@@ -7,7 +7,7 @@ dependencies = [
     "discord-webhook~=1.4.1",
     "PyYAML~=6.0.0",
     "timedeltaparse>=0.0.1",
-    "pymongo>=4.19.0",
+    "pymongo>=4.20.2",
 ]
 
 [project.scripts]
